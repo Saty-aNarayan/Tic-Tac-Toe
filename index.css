@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+  }
+
+.board {
+display: grid;
+column-gap: 100px;
+grid-template-columns: auto auto auto;
+grid-template-rows: auto auto auto;
+row-gap: 100px;
+justify-content: center;
+margin-top: 20px;
+}
+
+.cell {
+    background-color: aqua;
+    border: 5px solid black;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: center;
+    cursor: cell;
+}
